@@ -7,7 +7,7 @@ I completed a 6-month Data Analyst internship at **iTpreneur Edutech**, where I 
 - 🔭 Currently building end-to-end analytics projects — from data preprocessing and model building to interactive dashboard design
 - 🛠️ **Languages:** C, C++, Python
 - 📊 **Data & BI Tools:** Power BI, DAX, Tableau, Excel, MySQL
-- 📦 **Libraries:** Pandas, NumPy, Scikit-learn
+- 📦 **Libraries:** Pandas, NumPy
 - 🌱 Currently sharpening SQL and Python for data analytics
 - 📫 Reach me at **sanjivanivdhanawade02@gmail.com**
 
